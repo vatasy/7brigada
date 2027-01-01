@@ -1,0 +1,6 @@
+ќставл€ем в корневом каталоге сайта папки "video", "audio" и данный файл.
+
+«вук: ћен€€ем в первой строке файла "index.html" слова "<!-- Created by Artisteer v4.3.0.60745 -->" 
+на "<audio src="http://7бригада.рф/audio/7gtbr.mp3" autoplay loop controls> </audio>"
+
+"Ћичный состав" оставл€ем без измененений
